@@ -1,4 +1,4 @@
-##RESOLVE is a Bayesian inference package for image reconstruction in radio interferometry.
+RESOLVE is a Bayesian inference package for image reconstruction in radio interferometry.
 
 ### Stable features:
 
