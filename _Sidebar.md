@@ -1,3 +1,3 @@
-* [[Home]]
-* [[Getting started]]
-* [[RESOLVE modes]]
+[[Home]]
+[[Getting started]]
+[[RESOLVE modes]]
