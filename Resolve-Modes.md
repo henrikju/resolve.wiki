@@ -1,0 +1,1 @@
+Detailed descripton of all available standard Resolve modes.
