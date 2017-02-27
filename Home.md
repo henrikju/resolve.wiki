@@ -1,5 +1,17 @@
 # RESOLVE - A Bayesian algorithm for aperture synthesis imaging in radio astronomy
 
+[What is Resolve?](#what-is-resolve?)
+
+[How to use Resolve?](#how-to-use-resolve?)
+
+[Which new features does RESOLVE introduce into radio imaging?](#which-new-features-does-RESOLVE-introduce-into-radio-imaging?)
+
+[Bayesian inference in imaging: some detailed comments](#bayesian-inference-in-imaging:-some-detailed-comments)
+
+[Limitations and problems with the current code](#limitations-and-problems-with-the-current-code)
+
+[Future prospects](#future-prospects)
+
 ## What is RESOLVE?
 
 ### Stable features:
