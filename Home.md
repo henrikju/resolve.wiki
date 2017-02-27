@@ -6,7 +6,7 @@
 
 [Which new features does RESOLVE introduce into radio imaging?](#which-new-features-does-RESOLVE-introduce-into-radio-imaging?)
 
-[Bayesian inference in imaging: some detailed comments](#bayesian-inference-in-imaging:-some-detailed-comments)
+[Some detailed comments on Bayesian inference in imaging](#some-detailed-comments-on-bayesian-inference-in-imaging)
 
 [Limitations and problems with the current code](#limitations-and-problems-with-the-current-code)
 
@@ -38,7 +38,7 @@ possibly more robust in high noise cases, against outliers or wrongly measured n
 
 ## Which new features does RESOLVE introduce into radio imaging?
 
-## Bayesian inference in imaging: some detailed comments
+## Some detailed comments on Bayesian inference in imaging
 
 ## Limitations and problems with the current code
 
