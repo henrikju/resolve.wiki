@@ -1,6 +1,6 @@
 ## Installation procedure
 
-RESOLVE in its current state is mostly a python package, with some parts written in cython for better performance. The installation of the main package is therefore quite straight forward, as long as all prerequisite libraries are installed ([Prerequisite libraries]). Just download or clone the code package master branch from the github repository. 
+RESOLVE in its current state is mostly a python package, with some parts written in cython for better performance. The installation of the main package is therefore quite straight forward, as long as all prerequisite libraries are installed ([Prerequisite libraries](##Header2)). Just download or clone the code package master branch from the github repository. 
 
 The code is mostly ready to go. Only if the approximative response, introduced in the fastresolve paper (http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2016arXiv160504317G&db_key=PRE&link_type=ABSTRACT), should be used a quick cython compilation needs to be run. For this, go to the subdirectory "response_approximation" and run once 
 python setup.py install (--inplace).
