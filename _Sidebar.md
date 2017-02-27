@@ -2,6 +2,8 @@
 
 [[Getting started]]
 
+[[Installation]]
+
 [[RESOLVE modes]]
 
 [[Mode customization and experimental features]]
