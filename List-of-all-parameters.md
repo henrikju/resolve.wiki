@@ -2,13 +2,13 @@
 
 ### Name: Type; Default; *Short Description*
 
-**multifrequency**: boolean; False;
+**multifrequency**: boolean; False; *sets the flag whether to run in (highly experimental) multifrequency mode or not*
 
-**pointresolve**: boolean; False
+**pointresolve**: boolean; False; *sets the flag whether to run in Point-resolve mode*
 
-**pspec**: boolean; True
+**pspec**: boolean; True; *sets the flag whether to run with power spectrum reconstruction or not*
 
-**uncertainty**: boolean; False
+**uncertainty**: boolean; False; *sets the flag whether to prepare to calculate an uncertainty map or not (computationally very expansive)*
 
 **stokes**: string; I
 
