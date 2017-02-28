@@ -2,30 +2,30 @@
 
 ### Name: Type; Default; *Short Description*
 
-**multifrequency**: boolean; False; *sets the flag whether to run in (highly experimental) multifrequency mode or not*
+**multifrequency**: boolean; False; *sets the flag whether to run in (highly experimental) multifrequency mode or not.*
 
-**pointresolve**: boolean; False; *sets the flag whether to run in Point-resolve mode*
+**pointresolve**: boolean; False; *sets the flag whether to run in Point-resolve mode.*
 
-**pspec**: boolean; True; *sets the flag whether to run with power spectrum reconstruction or not*
+**pspec**: boolean; True; *sets the flag whether to run with power spectrum reconstruction or not.*
 
-**uncertainty**: boolean; False; *sets the flag whether to prepare to calculate an uncertainty map or not (computationally very expansive)*
+**uncertainty**: boolean; False; *sets the flag whether to prepare to calculate an uncertainty map or not (computationally very expansive).*
 
 **stokes**: string; I; *sets whether to run a total intensity or polarization reconstruction. Until now the polarization reconstruction is not implemented but being worked on.*
 
-**ftmode**: string; gfft; *sets the mode which gridding library is used. Momentarily chose from: gfft, wsclean (if installed).
+**ftmode**: string; gfft; *sets the mode which gridding library is used. Momentarily chose from: gfft, wsclean (if installed).*
 
 
 
-**fastresolve**: boolean; False; *sets the flag whether to run with the fastRESOLVE gridding approximation*
+**fastresolve**: boolean; False; *sets the flag whether to run with the fastRESOLVE gridding approximation.*
 
-**crude_Hessian**: boolean; False; *sets the flag whether to strongly approximate the Posterior for the power spectrum reconstruction. Only tested in conjunction with fastresolve=True* 
+**crude_Hessian**: boolean; False; *sets the flag whether to strongly approximate the Posterior for the power spectrum reconstruction. Only tested in conjunction with fastresolve=True.* 
 
 
-**rho0**: float; 1
+**rho0**: float; 1; *a parameter that sets an overall scale for the reconstucted field during the reconstruction. Sometimes useful to tame the numerics since the lognormal field can become very large in some cases. Usually should be kept at 1.*
 
-**pbeam**: string; ' '  
+**pbeam**: string; ' '; *gives a directory for a primary beam file to be included in the reconstruction. The file needs to be in .npy format and have the same size as the image. No varying primary beam can be considered in the moment.*
 
-**noise_est**: string; simple
+**noise_est**: string; simple;
 
 **freq**: integer; 0 0
 
