@@ -59,3 +59,24 @@ python resolve.py _data_pathname imsize cellsize_ _**custom**_
 
 ##List of algorithms
 
+- resolve_map
+
+- point_resolve_map_m
+
+- point_resolve_map_u
+
+- point_resolve_pure_point
+
+- mf_resolve_map_alpha
+
+- wienerfilter_map
+
+- resolve_pspec
+
+- mf_resolve_pspec_a
+
+- uncertainty_m
+
+- uncertainty_a
+
+- noise_estimation
