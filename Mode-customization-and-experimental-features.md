@@ -14,7 +14,7 @@ which would run ten times the extended sources MAP optimization followed by a po
 
 A **parameter file** is actually a file indicating all parameter changes relative to the default parameter set saved in "configuration/parameters/default-parameters.cfg" that should be used for a specific algorithm call. This way, only the parameters that should be changed need to be specified. Together with the runfile, in principle, numerous, elaborate numerical strategies of algorithm sets with different settings can be explored and combined. The syntax is that every line specifies a parameter change, which is given as "parameter type - parameter name - parameter value". An example would be "resolve.cfg":
 
-> float ncpu 8
+> float ncpu 2
 
 > float nrun 8
 
@@ -51,6 +51,10 @@ A **parameter file** is actually a file indicating all parameter changes relativ
 > float pspec_iter 150
 
 > integer callbackfrequency 10
+
+To run a custom mode, a runfile needs to be saved in "configuration/runfiles" possible using any parameter file available in "configuration/parameters" as specified in the runfile itself. Then, RESOLVE can be run using the new mode in the usualy way. Say, for the runfile "custom.run", this would mean
+
+python resolve.py _data_pathname imsize cellsize_ _**custom**_
 
 
 ##List of algorithms
