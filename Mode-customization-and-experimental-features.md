@@ -5,7 +5,9 @@ The subdirectory "configuration" holds all the needed information for resolve to
 A runfile specifies which algorithm is being used in what order and using which set of parameters. The algorithms are defined in "algorithm.py" and comprise different optimization tasks that can be combined in different ways. The syntax is that first a loop number indicates how often the following algorithm blocks are repeated and then the algorithms with their parameter files are listed. A simple example would be
 
 > 10
+
 > resolve_map resolve.cfg
+
 > resolve_pspec resolve.cfg
 
 which would run ten times the extended sources MAP optimization followed by a power spectrum parameter inference using the parameter set specified in resolve.cfg.
