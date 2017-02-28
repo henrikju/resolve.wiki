@@ -65,18 +65,18 @@ python resolve.py _data_pathname imsize cellsize_ _**custom**_
 
 - *point_resolve_map_u*: the MAP optimization for the compact field, while considering the full Point-Resolve Posterior including the extended field kept constant.
 
-- point_resolve_pure_point: the MAP optimization only for the compact field, while considering only a Point-Posterior. No extended field is included.
+- *point_resolve_pure_point*: the MAP optimization only for the compact field, while considering only a Point-Posterior. No extended field is included.
 
-- mf_resolve_map_alpha: the (highly experimental) MAP optimization routine for a spectral index field modelled via a Gaussian prior.
+- *mf_resolve_map_alpha*: the (highly experimental) MAP optimization routine for a spectral index field modelled via a Gaussian prior.
 
-- wienerfilter_map: a simple Wiener Filter oprimization assuming a Gaussian instead of a Lognormal prior for the extended field. No compact field is considered.
+- *wienerfilter_map*: a simple Wiener Filter oprimization assuming a Gaussian instead of a Lognormal prior for the extended field. No compact field is considered.
 
-- resolve_pspec: the oprimization routine for the reconstructin of power spectrum parameters given a constant extended field.
+- *resolve_pspec*: the oprimization routine for the reconstructin of power spectrum parameters given a constant extended field.
 
-- mf_resolve_pspec_a: the oprimization routine for the reconstructin of power spectrum parameters for the spectral index field, given a constant spectral index.
+- *mf_resolve_pspec_a*: the oprimization routine for the reconstructin of power spectrum parameters for the spectral index field, given a constant spectral index.
 
-- uncertainty_m: the routine which calculates an extended uncertainty map given the current reconstruction and therefore posterior.
+- *uncertainty_m*: the routine which calculates an extended uncertainty map given the current reconstruction and therefore posterior.
 
-- uncertainty_a: the routine which calculates a spectral index uncertainty map given the current reconstruction and therefore posterior.
+- *uncertainty_a*: the routine which calculates a spectral index uncertainty map given the current reconstruction and therefore posterior.
 
-- noise_estimation: a simple visibility noise estimation routine, which uses the residual given the current reconstruction to re-estimate the initial guess for the visibility noise. Sometimes helpful if the initial guess was bad or in low signal to noise cases.
+- *noise_estimation*: a simple visibility noise estimation routine, which uses the residual given the current reconstruction to re-estimate the initial guess for the visibility noise. Sometimes helpful if the initial guess was bad or in low signal to noise cases.
