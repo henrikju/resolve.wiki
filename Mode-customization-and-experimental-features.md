@@ -12,7 +12,7 @@ A **runfile** specifies which algorithm is being used in what order and using wh
 
 which would run ten times the extended sources MAP optimization followed by a power spectrum parameter inference using the parameter set specified in resolve.cfg. 
 
-All possible algorithms are listed at the end of this page.
+All possible algorithms are listed [here](#list-of-algorithms), at the end of this page.
 
-
+##List of algorithms
 
