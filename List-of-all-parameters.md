@@ -10,15 +10,15 @@
 
 **uncertainty**: boolean; False; *sets the flag whether to prepare to calculate an uncertainty map or not (computationally very expansive)*
 
-**stokes**: string; I
+**stokes**: string; I; *sets whether to run a total intensity or polarization reconstruction. Until now the polarization reconstruction is not implemented but being worked on.*
 
-**ftmode**: string; gfft
+**ftmode**: string; gfft; *sets the mode which gridding library is used. Momentarily chose from: gfft, wsclean (if installed).
 
 
 
-**fastresolve**: boolean; False
+**fastresolve**: boolean; False; *sets the flag whether to run with the fastRESOLVE gridding approximation*
 
-**crude_Hessian**: boolean; False
+**crude_Hessian**: boolean; False; *sets the flag whether to strongly approximate the Posterior for the power spectrum reconstruction. Only tested in conjunction with fastresolve=True* 
 
 
 **rho0**: float; 1
