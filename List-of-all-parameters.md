@@ -4,190 +4,190 @@
 
 **multifrequency**: boolean; False
 
-boolean pointresolve False
+**pointresolve**: boolean; False
 
-boolean pspec True
+**pspec**: boolean; True
 
-boolean uncertainty False
+**uncertainty**: boolean; False
 
-string stokes I
+**stokes**: string; I
 
-string ftmode gfft
+**ftmode**: string; gfft
 
 
 
-boolean fastresolve False
+**fastresolve**: boolean; False
 
-boolean crude_Hessian False
+**crude_Hessian**: boolean; False
 
 
-float rho0 1
+**rho0**: float; 1
 
-string pbeam 
+**pbeam**: string; ' '  
 
-string noise_est simple
+**noise_est**: string; simple
 
-integer freq 0 0
+**freq**: integer; 0 0
 
-integer final_convlevel 4
+**final_convlevel**: integer; 4
 
-float map_conv 1e-1
+**map_conv**: float; 1e-1
 
-float map_conv_u 1e-1
+**map_conv_u**: float; 1e-1
 
-float map_conv_a 1e-1
+**map_conv_a**: float; 1e-1
 
-float pspec_conv 1e-1
+**pspec_conv**: float; 1e-1
 
-float pspec_conv_a 1e-1
+**pspec_conv_a**: float; 1e-1
 
-string map_algo L-BFGS-B
+**map_algo**: string; L-BFGS-B
 
-string map_algo_u L-BFGS-B
+**map_algo_u**: string; L-BFGS-B
 
-tring map_algo_a L-BFGS-B
+**map_algo_a**: string; L-BFGS-B
 
-string pspec_algo cg
+**pspec_algo**: string; cg
 
-string pspec_algo_a cg
+**pspec_algo_a**: string; cg
 
-float SNR_assumed 10
+**SNR_assumed**: float; 10
 
-integer callbackfrequency 5
+**callbackfrequency**: integer; 5
 
-string uvcut False
+**uvcut**: string; False
 
-float uvcutval 1000
+**uvcutval**: float; 1000
 
 
-string init_type_m const
+**init_type_m**: string; const
 
-string init_type_u const
+**init_type_u**: string; const
 
-string init_type_a const
+**init_type_a**: string; const
 
-string init_type_p structure
+**init_type_p**: string; structure
 
-string init_type_p_a structure
+**init_type_p_a**: string; structure
 
-boolean sg_logim False
+**sg_logim**: boolean; False
 
-boolean sg_meanim False
+**sg_meanim**: boolean; False
 
-boolean sg_logim_u False
+**sg_logim_u**: boolean; False
 
-boolean sg_meanim_u False
+**sg_meanim_u**: boolean; False
 
-boolean sg_meanim_a False
+**sg_meanim_a**: boolean; False
 
-boolean highmonopole True
+**highmonopole**: boolean; True
 
-boolean highmonopole_a False
+**highmonopole_a**: boolean; False
 
-float m_start -6
+**m_start**: float; -6
 
-float u_start -2
+**u_start**: float; -2
 
-float a_start -2
+**a_start**: float; -2
 
-float p_start 0.1
+**p_start**: float; 0.1
 
-float p_start_a 0.1
+**p_start_a**: float; 0.1
 
-float zoomfactor 1
+**zoomfactor**: float; 1
 
 
 
-float M0_start 0
+**M0_start**: float; 0
 
-float M0_start_a 0
+**M0_start_a**: float; 0
 
-float bins 70
+**bins**: float; 70
 
-float bins_a 70
+**bins_a**: float; 70
 
-float beta 1.5
+**beta**: float; 1.5
 
-float eta 4e-6
+**eta**: float; 4e-6
 
-float alpha_prior 0
+**alpha_prior**: float; 0
 
-float alpha_prior_a 0
+**alpha_prior_a**: float; 0
 
-float smoothing 10
+**smoothing**: float; 10
 
-float smoothing_a 10
+**smoothing_a**: float; 10
 
-float map_alpha 1e-4
+**map_alpha**: float; 1e-4
 
-float map_tol 1e-5
+**map_tol**: float; 1e-5
 
-float map_clevel 3
+**map_clevel**: float; 3
 
-float map_iter 100
+**map_iter**: float; 100
 
-float map_alpha_u 1e-4
+**map_alpha_u**: float; 1e-4
 
-float map_tol_u 1e-5
+**map_tol_u**: float; 1e-5
 
-float map_clevel_u 3
+**map_clevel_u**: float; 3
 
-float map_iter_u 100
+**map_iter_u**: float; 100
 
-float map_alpha_a 1e-4
+**map_alpha_a**: float; 1e-4
 
-float map_tol_a 1e-5
+**map_tol_a**: float; 1e-5
 
-float map_clevel_a 3
+**map_clevel_a**: float; 3
 
-float map_iter_a 100
+**map_iter_a**: float; 100
 
-float pspec_tol 1e-3
+**pspec_tol**: float; 1e-3
 
-float pspec_clevel 3
+**pspec_clevel**: float; 3
 
-float pspec_iter 150
+**pspec_iter**: float; 150
 
-float ncpu 2
+**ncpu**: float; 2
 
-float nrun 8
+**nrun**: float; 8
 
-float ncpu_a 2
+**ncpu_a**: float; 2
 
-float nrun_a 8
+**nrun_a**: float; 8
 
-float reg_var 0.9
+**reg_var**: float; 0.9
 
 
 
-boolean simulating False
+**simulating**: boolean; False
 
-boolean compact False
+**compact**: boolean; False
 
-float k0 19099
+**k0**: float; 19099
 
-float sigalpha 2.0
+**sigalpha**: float; 2.0
 
-integer signal_seed 454810740
+**signal_seed**: integer; 454810740
 
-float p0_sim 9.7e-18
+**p0_sim**: float; 9.7e-18
 
-float SNR 1
+**SNR**: float; 1
 
-float offset 0
+**offset**: float; 0
 
-integer simpix 100
+**simpix**: integer; 100
 
-integer compact_seed 36327868
+**compact_seed **: integer; 36327868
 
-float sim_eta 1e-7
+**sim_eta**: float; 1e-7
 
-float pfactor 5
+**pfactor**: float; 5
 
-integer nsources 50
+**nsources**: integer; 50
 
-integer noise_seed 3127312
+**noise_seed**: integer; 3127312
 
-float noise_corruption 0.
+**noise_corruption**: float; 0.
 
-string uv_cut_str False
+**uv_cut_str**: string; False
