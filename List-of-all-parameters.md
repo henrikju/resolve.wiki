@@ -1,8 +1,8 @@
 
 
-### Name: Type; Default
+### Name: Type; Default; *Short Description*
 
-**multifrequency**: boolean; False
+**multifrequency**: boolean; False;
 
 **pointresolve**: boolean; False
 
