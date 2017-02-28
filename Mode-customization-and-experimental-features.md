@@ -1,1 +1,1 @@
-Mode customization and experimental features
+The RESOLVE modes [[RESOLVE modes]] can easily be customized, so that interested users can write their own modes with completely adapted sets of paraemeters and combinations of algorithm blocks.
