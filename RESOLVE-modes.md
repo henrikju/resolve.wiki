@@ -3,7 +3,7 @@ RESOLVE is still a relatively new algorithm package. Therefore, only a few "stan
 The RESOLVE modes are different run modes that have been found to be (more or less) robust, employing a fixed set of default numerical parameters for the underlying inference and optimization routines. The idea is that for these
 'standard cases' and assuming a high signal-to-noise ratio in the data, the end user only has to choose from these and doesn't need to bother with the complex numerical details. 
 
-In addition, every interested user can [[define custom modes|Mode customization and experimental features]] and change virtually all parameters and combinations of sub-routines. This way the more experimental features like some versions of PointResolve or MF-Resolve ór any hybrid mode can be fully explored.
+In addition, every interested user can [[define custom modes|Mode customization and experimental features]] and change virtually all parameters and combinations of sub-routines. This way the more experimental features like some versions of Point-Resolve or MF-Resolve or any hybrid mode can be fully explored.
 
 ## Current standard modes
 
