@@ -1,4 +1,4 @@
-The [[RESOLVE modes]] can easily be customized, so that interested users can write their own modes with completely adapted sets of parameters and combinations of algorithm blocks.
+The [[RESOLVE modes]] can easily be customized, so that interested users can write their own modes with completely adapted sets of parameters and combinations of algorithm blocks. For these purposes, an "algorithm" is a small building block of the Bayesian optimization routines underlying RESOLVE and might be aranged differently for numerical performance. For instance, within the Point-Resolve framework, a classical example for algorithms in this sens would be the optimization routine to produce a MAP result either for the compact or the extended field. Since the other field is considered to be constant during the optimization of one, the order is only important for numerical reasons.  
 
 The subdirectory "configuration" holds all the needed information for resolve to run any customized mode saved there. The basic concept of defining a mode resides on two type of simple text files: "runfiles" (ending .run) and "parameter configuration files" (ending .cfg), saved in the respective directories in "configuration". 
 
@@ -59,24 +59,24 @@ python resolve.py _data_pathname imsize cellsize_ _**custom**_
 
 ##List of algorithms
 
-- resolve_map
+- resolve_map: the basic MAP optimization for the extended field given a constant set of power spectrum parameters. 
 
-- point_resolve_map_m
+- point_resolve_map_m: the MAP optimization for the extended field given a constant set of power spectrum parameters, while considering the full Point-Resolve Posterior including the compact field kept constant.
 
-- point_resolve_map_u
+- point_resolve_map_u: the MAP optimization for the compact field, while considering the full Point-Resolve Posterior including the extended field kept constant.
 
-- point_resolve_pure_point
+- point_resolve_pure_point: the MAP optimization only for the compact field, while considering only a Point-Posterior. No extended field is included.
 
-- mf_resolve_map_alpha
+- mf_resolve_map_alpha: the (highly experimental) MAP optimization routine for a spectral index field modelled via a Gaussian prior.
 
-- wienerfilter_map
+- wienerfilter_map: a simple Wiener Filter oprimization assuming a Gaussian instead of a Lognormal prior for the extended field. No compact field is considered.
 
-- resolve_pspec
+- resolve_pspec: the oprimization routine for the reconstructin of power spectrum parameters given a constant extended field.
 
-- mf_resolve_pspec_a
+- mf_resolve_pspec_a: the oprimization routine for the reconstructin of power spectrum parameters for the spectral index field, given a constant spectral index.
 
-- uncertainty_m
+- uncertainty_m: the routine which calculates an extended uncertainty map given the current reconstruction and therefore posterior.
 
-- uncertainty_a
+- uncertainty_a: the routine which calculates a spectral index uncertainty map given the current reconstruction and therefore posterior.
 
-- noise_estimation
+- noise_estimation: a simple visibility noise estimation routine, which uses the residual given the current reconstruction to re-estimate the initial guess for the visibility noise. Sometimes helpful if the initial guess was bad or in low signal to noise cases.
