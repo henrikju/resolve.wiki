@@ -59,11 +59,11 @@ python resolve.py _data_pathname imsize cellsize_ _**custom**_
 
 ##List of algorithms
 
-- resolve_map: the basic MAP optimization for the extended field given a constant set of power spectrum parameters. 
+- *resolve_map*: the basic MAP optimization for the extended field given a constant set of power spectrum parameters. 
 
-- point_resolve_map_m: the MAP optimization for the extended field given a constant set of power spectrum parameters, while considering the full Point-Resolve Posterior including the compact field kept constant.
+- *point_resolve_map_m*: the MAP optimization for the extended field given a constant set of power spectrum parameters, while considering the full Point-Resolve Posterior including the compact field kept constant.
 
-- point_resolve_map_u: the MAP optimization for the compact field, while considering the full Point-Resolve Posterior including the extended field kept constant.
+- *point_resolve_map_u*: the MAP optimization for the compact field, while considering the full Point-Resolve Posterior including the extended field kept constant.
 
 - point_resolve_pure_point: the MAP optimization only for the compact field, while considering only a Point-Posterior. No extended field is included.
 
