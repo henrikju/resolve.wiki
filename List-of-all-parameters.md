@@ -1,6 +1,6 @@
 
 
-### Name - Type - Default
+### Name: Type; Default
 
 **multifrequency**: boolean; False
 
