@@ -1,4 +1,8 @@
-boolean multifrequency False
+
+
+### Name - Type - Default
+
+**multifrequency**: boolean; False
 
 boolean pointresolve False
 
