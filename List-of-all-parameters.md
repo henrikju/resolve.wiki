@@ -51,7 +51,7 @@
 
 **pspec_conv_a**: float; 1e-1 *Sets the level of difference between two spectral index power spectrum reconstructions needed to achieve one level of convergence.*
 
-**map_algo**: string; L-BFGS-B; _**crucial parameter**_, *sets which oprimization routine is used to find the MAP solution for the extended field. **Standard is L-BFGS-B**. Options are either "sd" for a steepest descent or any of the routines implemented in [https://docs.scipy.org/doc/scipy-0.18.1/reference/generated/scipy.optimize.minimize.html|scipy.optimize.minimize].
+**map_algo**: string; L-BFGS-B; _**crucial parameter**_, *sets which oprimization routine is used to find the MAP solution for the extended field. **Standard is L-BFGS-B**. Options are either "sd" for a steepest descent or any of the routines implemented in scipy.optimize.minimize (https://docs.scipy.org/doc/scipy-0.18.1/reference/generated/scipy.optimize.minimize.html).
 
 **map_algo_u**: string; L-BFGS-B
 
