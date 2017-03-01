@@ -76,15 +76,49 @@
 
 **init_type_m**: string; const; _**crucial parameter**_, *which extended starting guess to use for the first MAP optimization. Options are:*
 
-- *"const": a constant value. Works well if the constant value is chosen from a known total source flux (see [[Home]]).* 
+- *"const": a constant value. Works well if the constant value is chosen from a known total source flux (see [[Home]]).*
 
-**init_type_u**: string; const
+- *"dirty": uses the dirty image. From experience, not adviced in most cases. 
 
-**init_type_a**: string; const
+- *else: assumes the string parameter to point to a file that is assumed to be a .npy-file holding an image as starting guess (e.g. a CLEAN image). *
 
-**init_type_p**: string; structure
+**init_type_u**: string; const; _**crucial parameter**_, *which compact starting guess to use for the first MAP optimization. Options are:*
 
-**init_type_p_a**: string; structure
+- *"const": a constant value. Works well if the constant value is chosen from a known total source flux (see [[Home]]).*
+
+- *"dirty": uses the dirty image. From experience, not adviced in most cases. 
+
+- *else: assumes the string parameter to point to a file that is assumed to be a .npy-file holding an image as starting guess (e.g. a CLEAN image). *
+
+**init_type_a**: string; _**crucial parameter**_, *which extended starting guess to use for the first MAP optimization. Options are:*
+
+- *"const": a constant value. Works well if the constant value is chosen from a known total source flux (see [[Home]]).*
+
+- *else: assumes the string parameter to point to a file that is assumed to be a .npy-file holding an image as starting guess (e.g. a CLEAN image). *
+
+**init_type_p**: string; structure; _**crucial parameter**_, *which power spectrum starting guess to use for the first MAP optimization. Options are:*
+
+- *"const": a constant value. Simple but ok if chosen rather high and if the image starting guess is not bad.*
+
+- *"k^2": a generic falling power law with index 2.*
+
+- *"k^2_mon": a generic falling power law with index 2, with specially adjusted monopole roughly estimated from the starting guess.
+
+- *"structure": a generic falling power law with index 2, with specially adjusted scale roughly estimated from the starting guess.
+
+- *else: assumes the string parameter to point to a file that is assumed to be a .npy-file holding a specific power spectrum as starting guess (e.g. from a CLEAN image). *
+
+**init_type_p_a**: string; structure; _**crucial parameter**_, *which power spectrum starting guess to use for the first MAP optimization. Options are:*
+
+- *"const": a constant value. Simple but ok if chosen rather high and if the image starting guess is not bad.*
+
+- *"k^2": a generic falling power law with index 2.*
+
+- *"k^2_mon": a generic falling power law with index 2, with specially adjusted monopole roughly estimated from the starting guess.
+
+- *"structure": a generic falling power law with index 2, with specially adjusted scale roughly estimated from the starting guess.
+
+- *else: assumes the string parameter to point to a file that is assumed to be a .npy-file holding a specific power spectrum as starting guess (e.g. from a CLEAN image). *
 
 **sg_logim**: boolean; False
 
