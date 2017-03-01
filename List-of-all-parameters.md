@@ -33,25 +33,25 @@
 
 - "from_file": Loads a noise array from a file given directly in the code, resolve.py, line 1084. Rarely used.
 
-- else: Uses the "sigma" column of the measurement set.
+- else: Uses the "sigma" column of the measurement set.*
 
-**SNR_assumed**: float; 10
+**SNR_assumed**: float; 10; *defines the assumed signal-to-noise ratio possibly used in noise_est.*
 
-**freq**: integer; 0 0
+**freq**: integer; 0 0; *Sets the spectral window and channel used for this RESOLVE run. Standard RESOLVE always works on a single channel. Averages must be produced on the measurement set level. This parameter is ignored when multifrequency=True.*
 
-**final_convlevel**: integer; 4
+**final_convlevel**: integer; 4; *Sets the level of achieved convergences for the overall algorithm to stop before all iterations are done.*
 
-**map_conv**: float; 1e-1
+**map_conv**: float; 1e-1; *Sets the level of difference between two extended MAP image reconstructions needed to achieve one level of convergence.*
 
-**map_conv_u**: float; 1e-1
+**map_conv_u**: float; 1e-1; *Sets the level of difference between two compact MAP image reconstructions needed to achieve one level of convergence.*
 
-**map_conv_a**: float; 1e-1
+**map_conv_a**: float; 1e-1; *Sets the level of difference between two MAP spectral index image reconstructions needed to achieve one level of convergence.*
 
-**pspec_conv**: float; 1e-1
+**pspec_conv**: float; 1e-1; *Sets the level of difference between two power spectrum reconstructions needed to achieve one level of convergence.*
 
-**pspec_conv_a**: float; 1e-1
+**pspec_conv_a**: float; 1e-1 *Sets the level of difference between two spectral index power spectrum reconstructions needed to achieve one level of convergence.*
 
-**map_algo**: string; L-BFGS-B
+**map_algo**: string; L-BFGS-B; _**crucial parameter**_, *sets which oprimization routine is used to find the MAP solution for the extended field. **Standard is L-BFGS-B**. Options are either "sd" for a steepest descent or any of the routines implemented in [scipy.optimize.minimize|https://docs.scipy.org/doc/scipy-0.18.1/reference/generated/scipy.optimize.minimize.html].
 
 **map_algo_u**: string; L-BFGS-B
 
