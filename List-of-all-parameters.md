@@ -53,17 +53,23 @@
 
 **map_algo**: string; L-BFGS-B; _**crucial parameter**_, *sets which oprimization routine is used to find the MAP solution for the extended field. **Standard is L-BFGS-B**. Options are either "sd" for a steepest descent or any of the routines implemented in scipy.optimize.minimize (https://docs.scipy.org/doc/scipy-0.18.1/reference/generated/scipy.optimize.minimize.html).
 
-**map_algo_u**: string; L-BFGS-B
+**map_algo_u**: string; L-BFGS-B; _**crucial parameter**_, *sets which oprimization routine is used to find the MAP solution for the compact field. **Standard is L-BFGS-B**. Options are either "sd" for a steepest descent or any of the routines implemented in scipy.optimize.minimize (https://docs.scipy.org/doc/scipy-0.18.1/reference/generated/scipy.optimize.minimize.html).
 
-**map_algo_a**: string; L-BFGS-B
+**map_algo_a**: string; L-BFGS-B; _**crucial parameter**_, *sets which oprimization routine is used to find the MAP solution for the spectral index field. **Standard is L-BFGS-B**. Options are either "sd" for a steepest descent or any of the routines implemented in scipy.optimize.minimize (https://docs.scipy.org/doc/scipy-0.18.1/reference/generated/scipy.optimize.minimize.html).
 
-**pspec_algo**: string; cg
+**pspec_algo**: string; cg; _**crucial parameter**_, *sets which oprimization routine is used to find the solution for the power spectrum. **Standard is cg**. Options are either "cg" for conjugate gradient or "sd" for a steepest descent, both from nifty.
+ 
+**pspec_algo_a**: string; cg; _**crucial parameter**_, *sets which oprimization routine is used to find the solution for the spectral index power spectrum. **Standard is cg**. Options are either "cg" for conjugate gradient or "sd" for a steepest descent, both from nifty.
 
-**pspec_algo_a**: string; cg
+**callbackfrequency**: integer; 5; *sets the frequency with which intermediate iterations of optimization routines are saved. Can be found in "last_iterations".*
 
-**callbackfrequency**: integer; 5
+**uvcut**: string; False; *Sets whether to apply a uvcut to the data. Options are:
 
-**uvcut**: string; False
+- "smaller": only keep visibilities at uv distances smaller than uvcutval.
+
+- "larger": only keep visibilities at uv distances larger than uvcutval.
+
+- "False": no uvcut. *
 
 **uvcutval**: float; 1000
 
