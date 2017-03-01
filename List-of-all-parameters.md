@@ -12,7 +12,7 @@
 
 **stokes**: string; I; *sets whether to run a total intensity or polarization reconstruction. Until now the polarization reconstruction is not implemented but being worked on.*
 
-**ftmode**: string; gfft; *sets the mode which gridding library is used. Momentarily chose from: gfft, wsclean (if installed).*
+**ftmode**: string; gfft; *sets the mode which gridding library is used. Momentarily, options are: "gfft", "wsclean" (if installed).*
 
 
 
@@ -25,7 +25,17 @@
 
 **pbeam**: string; ' '; *gives a directory for a primary beam file to be included in the reconstruction. The file needs to be in .npy format and have the same size as the image. No varying primary beam can be considered in the moment.*
 
-**noise_est**: string; SNR_assumed; _**crucial parameter**_ *, sets the way RESOLVE should handle the visibility noise. An accurate knowledge of the measurement noise per visibility data point is absolutely crucial for RESOLVE to produce high quality reconstructions. The measurement noise is a central part of the statistical model behind the inference procedures implemented in RESOLVE (this would be true for any Bayesian method or even any Maximum-Likelihood-Fit of the visibility data). 
+**noise_est**: string; SNR_assumed; _**crucial parameter**_ *, sets the way RESOLVE should handle the visibility noise. An accurate knowledge of the measurement noise per visibility data point is absolutely crucial for RESOLVE to produce high quality reconstructions. The measurement noise is a central part of the statistical model behind the inference procedures implemented in RESOLVE (this would be true for any Bayesian method or even any Maximum-Likelihood-Fit of the visibility data). Options are 
+
+- "SNR_assumed": Assumes an empirical signal-to-noise ratio, defined in the float parameter SNR_assumed, and calculates a constant noise level from that. **Standard choice.**
+
+- "simple": Estimates the measurement noise from the fluctuations in the visibilities. Very inaccurate.
+
+- "from_file": Loads a noise array from a file given directly in the code, resolve.py, line 1084. Rarely used.
+
+- else: Uses the "sigma" column of the measurement set.
+
+**SNR_assumed**: float; 10
 
 **freq**: integer; 0 0
 
@@ -50,8 +60,6 @@
 **pspec_algo**: string; cg
 
 **pspec_algo_a**: string; cg
-
-**SNR_assumed**: float; 10
 
 **callbackfrequency**: integer; 5
 
