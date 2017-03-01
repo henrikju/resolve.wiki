@@ -25,7 +25,7 @@
 
 **pbeam**: string; ' '; *gives a directory for a primary beam file to be included in the reconstruction. The file needs to be in .npy format and have the same size as the image. No varying primary beam can be considered in the moment.*
 
-**noise_est**: string; simple;
+**noise_est**: string; SNR_assumed; _**crucial parameter**_ *, sets the way RESOLVE should handle the visibility noise. An accurate knowledge of the measurement noise per visibility data point is absolutely crucial for RESOLVE to produce high quality reconstructions. The measurement noise is a central part of the statistical model behind the inference procedures implemented in RESOLVE (this would be true for any Bayesian method or even any Maximum-Likelihood-Fit of the visibility data). 
 
 **freq**: integer; 0 0
 
