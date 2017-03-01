@@ -25,15 +25,15 @@
 
 **pbeam**: string; ' '; *gives a directory for a primary beam file to be included in the reconstruction. The file needs to be in .npy format and have the same size as the image. No varying primary beam can be considered in the moment.*
 
-**noise_est**: string; SNR_assumed; _**crucial parameter**_ *, sets the way RESOLVE should handle the visibility noise. An accurate knowledge of the measurement noise per visibility data point is absolutely crucial for RESOLVE to produce high quality reconstructions. The measurement noise is a central part of the statistical model behind the inference procedures implemented in RESOLVE (this would be true for any Bayesian method or even any Maximum-Likelihood-Fit of the visibility data). Options are 
+**noise_est**: string; SNR_assumed; _**crucial parameter**_ *, sets the way RESOLVE should handle the visibility noise. An accurate knowledge of the measurement noise per visibility data point is absolutely crucial for RESOLVE to produce high quality reconstructions. The measurement noise is a central part of the statistical model behind the inference procedures implemented in RESOLVE (this would be true for any Bayesian method or even any Maximum-Likelihood-Fit of the visibility data). Options are* 
 
-- "SNR_assumed": Assumes an empirical signal-to-noise ratio, defined in the float parameter SNR_assumed, and calculates a constant noise level from that. **Standard choice.**
+- *"SNR_assumed": Assumes an empirical signal-to-noise ratio, defined in the float parameter SNR_assumed, and calculates a constant noise level from that.* _**Standard choice.**_
 
-- "simple": Estimates the measurement noise from the fluctuations in the visibilities. Very inaccurate.
+- *"simple": Estimates the measurement noise from the fluctuations in the visibilities. Very inaccurate.*
 
-- "from_file": Loads a noise array from a file given directly in the code, resolve.py, line 1084. Rarely used.
+- *"from_file": Loads a noise array from a file given directly in the code, resolve.py, line 1084. Rarely used.*
 
-- else: Uses the "sigma" column of the measurement set.*
+- *else: Uses the "sigma" column of the measurement set.*
 
 **SNR_assumed**: float; 10; *defines the assumed signal-to-noise ratio possibly used in noise_est.*
 
@@ -51,30 +51,32 @@
 
 **pspec_conv_a**: float; 1e-1 *Sets the level of difference between two spectral index power spectrum reconstructions needed to achieve one level of convergence.*
 
-**map_algo**: string; L-BFGS-B; _**crucial parameter**_, *sets which oprimization routine is used to find the MAP solution for the extended field. **Standard is L-BFGS-B**. Options are either "sd" for a steepest descent or any of the routines implemented in scipy.optimize.minimize (https://docs.scipy.org/doc/scipy-0.18.1/reference/generated/scipy.optimize.minimize.html).
+**map_algo**: string; L-BFGS-B; _**crucial parameter**_, *sets which oprimization routine is used to find the MAP solution for the extended field.* _**Standard is L-BFGS-B**_ *. Options are either "sd" for a steepest descent or any of the routines implemented in scipy.optimize.minimize (https://docs.scipy.org/doc/scipy-0.18.1/reference/generated/scipy.optimize.minimize.html).*
 
-**map_algo_u**: string; L-BFGS-B; _**crucial parameter**_, *sets which oprimization routine is used to find the MAP solution for the compact field. **Standard is L-BFGS-B**. Options are either "sd" for a steepest descent or any of the routines implemented in scipy.optimize.minimize (https://docs.scipy.org/doc/scipy-0.18.1/reference/generated/scipy.optimize.minimize.html).
+**map_algo_u**: string; L-BFGS-B; _**crucial parameter**_, *sets which oprimization routine is used to find the MAP solution for the compact field.* _**Standard is L-BFGS-B**_ *. Options are either "sd" for a steepest descent or any of the routines implemented in scipy.optimize.minimize (https://docs.scipy.org/doc/scipy-0.18.1/reference/generated/scipy.optimize.minimize.html).*
 
-**map_algo_a**: string; L-BFGS-B; _**crucial parameter**_, *sets which oprimization routine is used to find the MAP solution for the spectral index field. **Standard is L-BFGS-B**. Options are either "sd" for a steepest descent or any of the routines implemented in scipy.optimize.minimize (https://docs.scipy.org/doc/scipy-0.18.1/reference/generated/scipy.optimize.minimize.html).
+**map_algo_a**: string; L-BFGS-B; _**crucial parameter**_, *sets which oprimization routine is used to find the MAP solution for the spectral index field.* _**Standard is L-BFGS-B**_ *. Options are either "sd" for a steepest descent or any of the routines implemented in scipy.optimize.minimize (https://docs.scipy.org/doc/scipy-0.18.1/reference/generated/scipy.optimize.minimize.html).*
 
-**pspec_algo**: string; cg; _**crucial parameter**_, *sets which oprimization routine is used to find the solution for the power spectrum. **Standard is cg**. Options are either "cg" for conjugate gradient or "sd" for a steepest descent, both from nifty.
+**pspec_algo**: string; cg; _**crucial parameter**_, *sets which oprimization routine is used to find the solution for the power spectrum.* _**Standard is cg**_ *. Options are either "cg" for conjugate gradient or "sd" for a steepest descent, both from nifty.*
  
-**pspec_algo_a**: string; cg; _**crucial parameter**_, *sets which oprimization routine is used to find the solution for the spectral index power spectrum. **Standard is cg**. Options are either "cg" for conjugate gradient or "sd" for a steepest descent, both from nifty.
+**pspec_algo_a**: string; cg; _**crucial parameter**_, *sets which oprimization routine is used to find the solution for the spectral index power spectrum.* _**Standard is cg**_ *. Options are either "cg" for conjugate gradient or "sd" for a steepest descent, both from nifty.*
 
 **callbackfrequency**: integer; 5; *sets the frequency with which intermediate iterations of optimization routines are saved. Can be found in "last_iterations".*
 
-**uvcut**: string; False; *Sets whether to apply a uvcut to the data. Options are:
+**uvcut**: string; False; *Sets whether to apply a uvcut to the data. Options are:*
 
-- "smaller": only keep visibilities at uv distances smaller than uvcutval.
+- *"smaller": only keep visibilities at uv distances smaller than uvcutval.*
 
-- "larger": only keep visibilities at uv distances larger than uvcutval.
+- *"larger": only keep visibilities at uv distances larger than uvcutval.*
 
-- "False": no uvcut. *
+- *"False": no uvcut. *
 
-**uvcutval**: float; 1000
+**uvcutval**: float; 1000; *the uv distance cutoff in numbers of wavelengths used in uvcut.*
 
 
-**init_type_m**: string; const
+**init_type_m**: string; const; _**crucial parameter**_, *which extended starting guess to use for the first MAP optimization. Options are:*
+
+- *"const": a constant value. Works well if the constant value is chosen from a known total source flux (see [[Home]]).* 
 
 **init_type_u**: string; const
 
