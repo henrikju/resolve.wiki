@@ -32,12 +32,13 @@ RESOLVE is a software package incorporating a number of Bayesian inference routi
 - PointResolve module, allowing for the simultaneous imaging and separation of point and extended sources. The statistical model is extended by a compact field described via a cutoff-inverse-gamma model. This model has two hyper-priors (cutoff and slope of the inverse gamma distribution) which do potentially effect the reconstruction. [See here for details.](#details-of-the-bayesian-inference-approach-in-RESOLVE)
 - rough noise estimation routine, additional inferring the visibility noise variance; 
 possibly more robust in high noise cases, against outliers or wrongly measured noise
-- usage of [wsclean](https://sourceforge.net/projects/wsclean/) functions for performance and functionality can be activated. Mostly gridding routines and w-stacking. Wsclean needs to be installed and the pywsclean.py file needs to be put into the same directory as RESOLVE.
+
 
 ### Highly Experimental (only really tested in simulations):
 
-- Multi-frequency RESOLVE, allowing for simultaneous reconstruction of total intensity and spectral index.
+- Multi-frequency RESOLVE, allowing for simultaneous reconstruction of total intensity and spectral index. The statistical model is extended by a spectral index field described via a Gaussian model. This field has its own spatial correlation, which gets reconstrcuted via a similar algorithm as for the extended field. [See here for details.](#details-of-the-bayesian-inference-approach-in-RESOLVE)
 
+- usage of [wsclean](https://sourceforge.net/projects/wsclean/) functions for performance and functionality can be activated. Mostly gridding routines and w-stacking. Wsclean needs to be installed and the pywsclean.py file needs to be put into the same directory as RESOLVE.
 
 ## How to use RESOLVE?
 
