@@ -89,14 +89,14 @@ Activates one of the available [[RESOLVE modes]], employing different features o
 'standard cases' and high SNR, the end user only has to choose from these and doesn't need to bother with the complex
 numerical details. Every interested user can define custom modes and change virtually all parameters and combinations 
 of sub-routines. This way the more experimental features like PointResolve or MF-Resolve can also be explored.
-For details see the wiki. 
+
 Current default modes:
 
-- 'resolve': standard extended sources prior only (link paper). Full gridding and many changes between
+- 'resolve': standard extended sources prior only. Full gridding and many changes between
  visibility and image space. In principle accurate but very slow. Bright point sorces will cause a problem and
  possibly be smoothed out
 
-- 'resolve_fast': standard extended sources prior only (link paper). Uses the fastresolve approximation to speed up
+- 'resolve_fast': standard extended sources prior only. Uses the fastresolve approximation to speed up
 computation time (uo to a few 100 times faster). Bright point sorces will cause a problem and
  possibly be smoothed out.
 
@@ -111,4 +111,23 @@ reconstruction. Conceptionally similar to classical major-minor cycles in CLEAN 
 
 ## Details of the Bayesian inference approach in RESOLVE
 
+For the moment, please consult the following publications
+
+- RESOLVE: A new algorithm for aperture synthesis imaging of extended emission in radio astronomy
+http://adsabs.harvard.edu/abs/2016A%26A...586A..76J
+
+- A new approach to multifrequency synthesis in radio interferometry 
+http://adsabs.harvard.edu/abs/2015A%26A...581A..59J
+
+- fastRESOLVE: fast Bayesian imaging for aperture synthesis in radio astronomy
+http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2016arXiv160504317G&db_key=PRE&link_type=ABSTRACT
+
+- NIFTY - Numerical Information Field Theory. A versatile PYTHON library for signal inference
+http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2013A%26A...554A..26S&db_key=AST&link_type=ABSTRACT
+
+- Information field theory for cosmological perturbation reconstruction and nonlinear signal analysis
+http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2009PhRvD..80j5005E&db_key=AST&link_type=ABSTRACT&high=5508ca396122870
+
 ## Future prospects
+
+All further development momentarily lies with the [group of Torsten Enßlin in Garching](http://www.mpa-garching.mpg.de/109183/Information-Field-Theory). 
