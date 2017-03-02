@@ -1,10 +1,10 @@
 # RESOLVE - A Bayesian algorithm for aperture synthesis imaging in radio astronomy
 
-[What is Resolve?](#what-is-resolve)
+[What is RESOLVE?](#what-is-resolve)
 
 [Which new features does RESOLVE introduce into radio imaging?](#which-new-features-does-RESOLVE-introduce-into-radio-imaging)
 
-[How to use Resolve?](#how-to-use-resolve)
+[How to use RESOLVE?](#how-to-use-resolve)
 
 [Tipps, tricks and limitations with the current code](#limitations-and-problems-with-the-current-code)
 
@@ -13,6 +13,10 @@
 [Future prospects](#future-prospects)
 
 ## What is RESOLVE?
+
+RESOLVE is a software package incorporating a number of Bayesian inference routines and algorithms specially designed for imaging in radio interferometry. The original RESOLVE algorithm as presented in http://adsabs.harvard.edu/abs/2016A%26A...586A..76J comprises the core part of the package. The RESOLVE package approaches imaging as a problem of statistical inference. Instead of fitting a parameter model or employing a more empirically designed (albeit very successful) algorithm like CLEAN, RESOLVE assumes a statistical model in which all image pixels become free parameters that are optimized using a Maximum-A-Posteriori (MAP) approach. In case of an extended source, the pixels are assumed to be correlated and the correlation structure is simultaneosly reconstructed and used to refine the MAP reconstruction. This means that RESOLVE constitutes an approximative inference approach, which avoids to use costly sampling procedures ([for more details see here or look into the papers](#some-detailed-comments-on-bayesian-inference-in-imaging)).
+
+
 
 ### Stable features:
 
