@@ -130,4 +130,4 @@ http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2009PhRvD..80j5005E&db_
 
 ## Future prospects
 
-All further development momentarily lies with the [group of Torsten Enßlin in Garching](http://www.mpa-garching.mpg.de/109183/Information-Field-Theory). 
+All further development momentarily lies with the [group of Torsten Enßlin at the MPA in Garching](http://www.mpa-garching.mpg.de/109183/Information-Field-Theory). Main lines of development encompass enhancing the Bayesian inference algorithms, scaling up the code for cluster architectures, and adding polarization imaging.
