@@ -18,8 +18,6 @@ RESOLVE is a software package incorporating a number of Bayesian inference routi
 
 ## Which new features does RESOLVE introduce into radio imaging?
 
-
-
 ### Stable features:
 
 - parameter-free Bayesian image reconstruction of radio continuum data with a focus on extended and weak diffuse sources.
@@ -34,7 +32,7 @@ RESOLVE is a software package incorporating a number of Bayesian inference routi
 - PointResolve module, allowing for the simultaneous imaging and separation of point and extended sources. 
 - rough noise estimation routine, additional inferring the visibility noise variance; 
 possibly more robust in high noise cases, against outliers or wrongly measured noise
-- usage of wsclean(LINK) functions for performance and functionality can be activated. Mostly gridding routines and w-stacking. Wsclean needs to be installed.
+- usage of [wsclean](https://sourceforge.net/projects/wsclean/) functions for performance and functionality can be activated. Mostly gridding routines and w-stacking. Wsclean needs to be installed and the pywsclean.py file needs to be put into the same directory as RESOLVE.
 
 ### Highly Experimental (only really tested in simulations):
 
