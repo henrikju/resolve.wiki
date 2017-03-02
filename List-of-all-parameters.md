@@ -120,31 +120,31 @@
 
 - *else: assumes the string parameter to point to a file that is assumed to be a .npy-file holding a specific power spectrum as starting guess (e.g. from a CLEAN image). *
 
-**sg_logim**: boolean; False
+**highmonopole**: boolean; True; *sets that, in addition to any power spectrum starting guess, the monopole is set to a very high value. From many tests, this ensures some numerical stability and prevents the optimization routine to run into a zero solution, at the cost of a somewhat longer runtime to bring down the monopole.*
 
-**sg_meanim**: boolean; False
+**highmonopole_a**: boolean; False; *sets that, in addition to any spectral index power spectrum starting guess, the monopole is set to a very high value. From many tests, this ensures some numerical stability and prevents the optimization routine to run into a zero solution, at the cost of a somewhat longer runtime to bring down the monopole.*
 
-**sg_logim_u**: boolean; False
+**sg_logim**: boolean; False; *Needs to be set to "True" if an extended starting guess image is in effect the logarithm of that image. Sometimes needed if only the log of the log-normal model image was saved.* 
 
-**sg_meanim_u**: boolean; False
+**sg_meanim**: boolean; False; *Needs to be set to "True" if an extended starting guess image is in effect the logarithm of that image* _**and**_ only its mean should be used. Sometimes needed if only the log of the log-normal model image was saved.*
 
-**sg_meanim_a**: boolean; False
+**sg_logim_u**: boolean; False; *Needs to be set to "True" if a compact starting guess image is in effect the logarithm of that image. Sometimes needed if only the log of the log-normal model image was saved.* 
 
-**highmonopole**: boolean; True
+**sg_meanim_u**: boolean; False; *Needs to be set to "True" if a compact starting guess image is in effect the logarithm of that image* _**and**_ only its mean should be used. Sometimes needed if only the log of the log-normal model image was saved.*
 
-**highmonopole_a**: boolean; False
+**sg_meanim_a**: boolean; False; *Needs to be set to "True" if only the mean should be used from a spectral index starting guess image.*
 
-**m_start**: float; -6
+**m_start**: float; -6; *start value for a constant extended starting guess. This is especially effective if the value is roughly the logarithm of the total flux divided by the number of pixels (see [[Home]]).*
 
-**u_start**: float; -2
+**u_start**: float; -2; *start value for a constant compact starting guess. This is especially effective if the value is roughly the logarithm of the total flux divided by the number of pixels (see [[Home]]).*
 
-**a_start**: float; -2
+**a_start**: float; -2; *start value for a constant spectral index starting guess.*
 
-**p_start**: float; 0.1
+**p_start**: float; 0.1; *start value for a constant power spectrum starting guess.*
 
-**p_start_a**: float; 0.1
+**p_start_a**: float; 0.1; *start value for a constant spectral index power spectrum starting guess.*
 
-**zoomfactor**: float; 1
+**zoomfactor**: float; 1; Sets of factor the scale up or down a starting guess image if the number of pixels do no coincide with the chosen imsize settings. An interpolation routine from scipy is employed [https://docs.scipy.org/doc/scipy-0.15.1/reference/generated/scipy.ndimage.interpolation.zoom.html].*
 
 
 
