@@ -144,100 +144,93 @@
 
 **p_start_a**: float; 0.1; *start value for a constant spectral index power spectrum starting guess.*
 
-**zoomfactor**: float; 1; Sets of factor the scale up or down a starting guess image if the number of pixels do no coincide with the chosen imsize settings. An interpolation routine from scipy is employed [[https://docs.scipy.org/doc/scipy-0.15.1/reference/generated/scipy.ndimage.interpolation.zoom.html]].*
+**zoomfactor**: float; 1; Sets of factor the scale up or down a starting guess image if the number of pixels do no coincide with the chosen imsize settings. An interpolation routine from scipy is employed ([[https://docs.scipy.org/doc/scipy-0.15.1/reference/generated/scipy.ndimage.interpolation.zoom.html]]).*
 
 
 
-**M0_start**: float; 0
+**M0_start**: float; 0; *An almost deprecated test parameter, that enforces numerical stability of the conjugate gradient routine for the matrix inversion needed in the power spectrum parameter estimation. It adds a positive constant diagonal to the matrix to ensure positive definiteness. The value is gradually reduced as not needed any more for this. This was needed in older versions, but the current setting seems stable enough, thus, usually set to zero.*
 
-**M0_start_a**: float; 0
+**M0_start_a**: float; 0; *An almost deprecated test parameter, that enforces numerical stability of the conjugate gradient routine for the matrix inversion needed in the spectral index power spectrum parameter estimation. It adds a positive constant diagonal to the matrix to ensure positive definiteness. The value is gradually reduced as not needed any more for this. This was needed in older versions, but the current setting seems stable enough, thus, usually set to zero.*
 
-**bins**: float; 70
+**bins**: float; 70; *The power spectrum is effectively binned for the parameter estimation and this parameter sets the nimber of (logarithmic) bins.*
 
-**bins_a**: float; 70
+**bins_a**: float; 70; *The spectral index power spectrum is effectively binned for the parameter estimation and this parameter sets the nimber of (logarithmic) bins.*
 
-**beta**: float; 1.5
+**beta**: float; 1.5; _**crucial parameter**_ *, one of two major hyperprior parameters of the point-resolve Posterior. Sets the slope towards high flux sources of the point source inverse gamme prior.*
 
-**eta**: float; 4e-6
+**eta**: float; 4e-6; _**crucial parameter**_ *, one of two major hyperprior parameters of the point-resolve Posterior. Sets the cutoff at the lower flux sources end of the point source inverse gamme prior.*
 
-**alpha_prior**: float; 0
+**alpha_prior**: float; 0; *A hyper-prior parameter of the power spectrum inverse gamma prior. It sets a damping of different scales. Should be left at "0", which keeps the prior similar to a non-informative Jeffreys prior.*
 
-**alpha_prior_a**: float; 0
+**alpha_prior_a**: float; 0; *A hyper-prior parameter of the spectral index power spectrum inverse gamma prior. It sets a damping of different scales. Should be left at "0", which keeps the prior similar to a non-informative Jeffreys prior.*
 
-**smoothing**: float; 10
+**smoothing**: float; 10; *A hyper-prior parameter of the power spectrum prior. The power spectrum model encompasses a "smoothing prior" ensuring the power spectrum te be sufficiently smooth (as expected from physical processes). This factor sets the basic smoothing scale. The larger, the stronger the smoothing.*
 
-**smoothing_a**: float; 10
-
-**map_alpha**: float; 1e-4
-
-**map_tol**: float; 1e-5
-
-**map_clevel**: float; 3
-
-**map_iter**: float; 100
-
-**map_alpha_u**: float; 1e-4
-
-**map_tol_u**: float; 1e-5
-
-**map_clevel_u**: float; 3
-
-**map_iter_u**: float; 100
-
-**map_alpha_a**: float; 1e-4
-
-**map_tol_a**: float; 1e-5
-
-**map_clevel_a**: float; 3
-
-**map_iter_a**: float; 100
-
-**pspec_tol**: float; 1e-3
-
-**pspec_clevel**: float; 3
-
-**pspec_iter**: float; 150
-
-**ncpu**: float; 2
-
-**nrun**: float; 8
-
-**ncpu_a**: float; 2
-
-**nrun_a**: float; 8
-
-**reg_var**: float; 0.9
+**smoothing_a**: float; 10; *A hyper-prior parameter of the spectral index power spectrum prior. The power spectrum model encompasses a "smoothing prior" ensuring the power spectrum te be sufficiently smooth (as expected from physical processes). This factor sets the basic smoothing scale. The larger, the stronger the smoothing.*
 
 
+**map_alpha**: float; 1e-4; *Numerical paramter, setting the canonical step length of the used extended optimization method.*
 
-**simulating**: boolean; False
+**map_tol**: float; 1e-5; *Numerical paramter, setting the wanted accuracy for convergence of the used extended optimization method.*
 
-**compact**: boolean; False
+**map_clevel**: float; 3; *Numerical paramter, setting the convergence level (times of convergence criteria met to achieve global convergence) of the nifty internal extended steepest descent method.*
 
-**k0**: float; 19099
+**map_iter**: float; 100; *Numerical paramter, setting the maximum number of iterations used extended optimization method.*
 
-**sigalpha**: float; 2.0
+**map_alpha_u**: float; 1e-4; *Numerical paramter, setting the canonical step length of the used compact optimization method.*
 
-**signal_seed**: integer; 454810740
+**map_tol_u**: float; 1e-5; *Numerical paramter, setting the wanted accuracy for convergence of the used compact optimization method.*
 
-**p0_sim**: float; 9.7e-18
+**map_clevel_u**: float; 3; *Numerical paramter, setting the convergence level (times of convergence criteria met to achieve global convergence) of the nifty internal compact steepest descent method.*
 
-**SNR**: float; 1
+**map_iter_u**: float; 100; *Numerical paramter, setting the maximum number of iterations used compact optimization method.*
 
-**offset**: float; 0
+**map_alpha_a**: float; 1e-4; *Numerical paramter, setting the canonical step length of the used spectral index optimization method.*
 
-**simpix**: integer; 100
+**map_tol_a**: float; 1e-5; *Numerical paramter, setting the wanted accuracy for convergence of the used spectral index optimization method.*
 
-**compact_seed **: integer; 36327868
+**map_clevel_a**: float; 3; *Numerical paramter, setting the convergence level (times of convergence criteria met to achieve global convergence) of the nifty internal spectral index steepest descent method.*
 
-**sim_eta**: float; 1e-7
+**map_iter_a**: float; 100; *Numerical paramter, setting the maximum number of iterations used for the spectral index optimization method.*
 
-**pfactor**: float; 5
+**pspec_tol**: float; 1e-3; *Numerical paramter, setting the wanted accuracy for convergence of the used power spectrum optimization method.*
 
-**nsources**: integer; 50
+**pspec_clevel**: float; 3; *Numerical paramter, setting the convergence level (times of convergence criteria met to achieve global convergence) of the used power spectrum optimization method.*
 
-**noise_seed**: integer; 3127312
+**pspec_iter**: float; 150; *Numerical paramter, setting the maximum number of iterations used for the power sepctrum optimization method.*
 
-**noise_corruption**: float; 0.
+**ncpu**: float; 2; *Number of cpus that can be used in multithreading of nifty processes.*
 
-**uv_cut_str**: string; False
+**nrun**: float; 8; *Number of random vectors that are used in estimating inverse operator matrix representations in nifty processes. For high accuracies, especially for uncertainty estimations, this should be much higher than 8, at least 128.*
+
+**ncpu_a**: float; 2; *Number of cpus that can be used in multithreading of nifty processes for all calculations concerning the spectral index.*
+
+**nrun_a**: float; 8; *Number of random vectors that are used in estimating inverse operator matrix representations in nifty processes for all calculations concerning the spectral index. For high accuracies, especially for uncertainty estimations, this should be much higher than 8, at least 128.*
+
+**reg_var**: float; 0.9; *Numerical parameter guiding the update of the measurement noise variance vector if updated using the noise_estimation algorithm. The lower, the more of the newly estimated value is trusted and directly used.*
+
+
+
+**simulating**: boolean; False; * Sets whether to run in simulation mode.*
+
+**compact**: boolean; False *Sets whether to also simulate compact sources from an inverse-gamma-like distribution, roughly matching the prior assumptions in Point-Resolve.*
+
+**k0**: float; 19099; *If the extended field is simulated as a log-normal field, this sets the breaking point of the assumed broken power spectrum describing the covariance of the underlying Gaussian random field.*
+
+**sigalpha**: float; 2.0; *If the extended field is simulated as a log-normal field, this sets the slope of the assumed broken power spectrum describing the covariance of the underlying Gaussian random field.*
+
+**signal_seed**: integer; 454810740; *If the extended field is simulated as a log-normal field, this sets the signal_seed of the underlying Gaussian random field.*
+
+**p0_sim**: float; 9.7e-18; *If the extended field is simulated as a log-normal field, this sets the constant values assumed to be multiplied with a broken power spectrum describing the covariance of the underlying Gaussian random field.*
+
+**offset**: float; 0; *If the extended field is simulated as a log-normal field, this sets the offset of the underlying Gaussian random field mean away from zero.*3
+
+**compact_seed **: integer; 36327868; *If the compactfield is simulated, this sets the signal_seed of the underlying inverse-gamma distribution draws.*
+
+**sim_eta**: float; 1e-7; *If the compactfield is simulated, this sets the main parameter of the underlying inverse-gamma distribution.*
+
+**SNR**: float; 1; *Sets the wanted signal-to-noise-ratio of the simulation.*
+
+**noise_seed**: integer; 3127312; *Sets the noise seed of the simulation.*
+
+**noise_corruption**: float; 0.; *Sets a factor by which the assumed noise variance is corrupted with respect to the real noise variance of the simulation.*
