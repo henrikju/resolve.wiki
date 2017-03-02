@@ -8,7 +8,7 @@
 
 [Tipps, tricks and limitations with the current code](#limitations-and-problems-with-the-current-code)
 
-[Some detailed comments on Bayesian inference in imaging](#some-detailed-comments-on-bayesian-inference-in-imaging)
+[Details of the Bayesian inference approach in RESOLVE](#Details of the Bayesian inference approach in RESOLVE)
 
 [Future prospects](#future-prospects)
 
@@ -20,7 +20,7 @@ RESOLVE is a software package incorporating a number of Bayesian inference routi
 
 ### Stable features:
 
-- parameter-free Bayesian image reconstruction of radio continuum data with a focus on extended and weak diffuse sources.
+- parameter-free Bayesian image reconstruction of radio continuum data with a focus on extended and weak diffuse sources. The extended sources are statistically described via a lognormal model. 
 - approximate posterior uncertainty map for the image dependent on the reconstructed image and on estimated measurement noise.
 - estimation of the spatial correlation structure of the radio astronomical source.
 - fastResolve module which speeds up the computation heavy standard algorithm using a gridded likelihood function with minimized information loss.
@@ -43,6 +43,6 @@ possibly more robust in high noise cases, against outliers or wrongly measured n
 
 ## Tipps, tricks and limitations with the current code
 
-## Some detailed comments on Bayesian inference in imaging
+## Details of the Bayesian inference approach in RESOLVE
 
 ## Future prospects
