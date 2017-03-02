@@ -144,7 +144,7 @@
 
 **p_start_a**: float; 0.1; *start value for a constant spectral index power spectrum starting guess.*
 
-**zoomfactor**: float; 1; Sets of factor the scale up or down a starting guess image if the number of pixels do no coincide with the chosen imsize settings. An interpolation routine from scipy is employed [https://docs.scipy.org/doc/scipy-0.15.1/reference/generated/scipy.ndimage.interpolation.zoom.html].*
+**zoomfactor**: float; 1; Sets of factor the scale up or down a starting guess image if the number of pixels do no coincide with the chosen imsize settings. An interpolation routine from scipy is employed [[https://docs.scipy.org/doc/scipy-0.15.1/reference/generated/scipy.ndimage.interpolation.zoom.html]].*
 
 
 
