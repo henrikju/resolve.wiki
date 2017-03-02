@@ -8,7 +8,7 @@
 
 [Tipps, tricks and limitations with the current code](#limitations-and-problems-with-the-current-code)
 
-[Details of the Bayesian inference approach in RESOLVE](#Details of the Bayesian inference approach in RESOLVE)
+[Details of the Bayesian inference approach in RESOLVE](#details-of-the-bayesian-inference-approach-in-RESOLVE)
 
 [Future prospects](#future-prospects)
 
@@ -20,16 +20,16 @@ RESOLVE is a software package incorporating a number of Bayesian inference routi
 
 ### Stable features:
 
-- parameter-free Bayesian image reconstruction of radio continuum data with a focus on extended and weak diffuse sources. The extended sources are statistically described via a lognormal model. 
+- parameter-free Bayesian image reconstruction of radio continuum data with a focus on extended and weak diffuse sources. The extended sources are statistically described via a lognormal model. [See here for details.](#details-of-the-bayesian-inference-approach-in-RESOLVE)
 - approximate posterior uncertainty map for the image dependent on the reconstructed image and on estimated measurement noise.
-- estimation of the spatial correlation structure of the radio astronomical source.
+- estimation of the spatial correlation structure of the radio astronomical source. The correlation structure of the source is represented as the covariance of the lognormal model, which is reconstructed assuming a Jeffrey's prior for the parameters of a parametrized power spectrum. [See here for details.](#details-of-the-bayesian-inference-approach-in-RESOLVE)
 - fastResolve module which speeds up the computation heavy standard algorithm using a gridded likelihood function with minimized information loss.
 - support for measurement sets.
 - included simple radio interferometric simulation tool (if uv-coverage is provided).
 
 ### Experimental (less tested) features:
 
-- PointResolve module, allowing for the simultaneous imaging and separation of point and extended sources. 
+- PointResolve module, allowing for the simultaneous imaging and separation of point and extended sources. The statistical model is extended by a compact field described via a cutoff-inverse-gamma model. This model has two hyper-priors (cutoff and slope of the inverse gamma distribution) which do potentially effect the reconstruction. [See here for details.](#details-of-the-bayesian-inference-approach-in-RESOLVE)
 - rough noise estimation routine, additional inferring the visibility noise variance; 
 possibly more robust in high noise cases, against outliers or wrongly measured noise
 - usage of [wsclean](https://sourceforge.net/projects/wsclean/) functions for performance and functionality can be activated. Mostly gridding routines and w-stacking. Wsclean needs to be installed and the pywsclean.py file needs to be put into the same directory as RESOLVE.
