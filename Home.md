@@ -2,13 +2,13 @@
 
 [What is Resolve?](#what-is-resolve)
 
-[How to use Resolve?](#how-to-use-resolve)
-
 [Which new features does RESOLVE introduce into radio imaging?](#which-new-features-does-RESOLVE-introduce-into-radio-imaging)
 
-[Some detailed comments on Bayesian inference in imaging](#some-detailed-comments-on-bayesian-inference-in-imaging)
+[How to use Resolve?](#how-to-use-resolve)
 
-[Limitations and problems with the current code](#limitations-and-problems-with-the-current-code)
+[Tipps, tricks and limitations with the current code](#limitations-and-problems-with-the-current-code)
+
+[Some detailed comments on Bayesian inference in imaging](#some-detailed-comments-on-bayesian-inference-in-imaging)
 
 [Future prospects](#future-prospects)
 
@@ -34,12 +34,12 @@ possibly more robust in high noise cases, against outliers or wrongly measured n
 
 - Multi-frequency RESOLVE, allowing for simultaneous reconstruction of total intensity and spectral index.
 
-## How to use RESOLVE?
-
 ## Which new features does RESOLVE introduce into radio imaging?
 
-## Some detailed comments on Bayesian inference in imaging
+## How to use RESOLVE?
 
-## Limitations and problems with the current code
+## Tipps, tricks and limitations with the current code
+
+## Some detailed comments on Bayesian inference in imaging
 
 ## Future prospects
