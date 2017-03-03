@@ -90,6 +90,8 @@ Activates one of the available [[RESOLVE modes]], employing different features o
 numerical details. Every interested user can define custom modes and change virtually all parameters and combinations 
 of sub-routines. This way the more experimental features like PointResolve or MF-Resolve can also be explored.
 
+_**For almost all modes, the best strategy to run RESOLVE successful in a blind fashion, is to choose a **_
+
 Current default modes:
 
 - 'resolve': standard extended sources prior only. Full gridding and many changes between
@@ -108,6 +110,10 @@ reconstruction. Conceptionally similar to classical major-minor cycles in CLEAN 
 - '*_simulation': run the chosen RESOLVE mode while simulating a data set. This mode needs a given uv-coverage to work.
 
 ## Tipps, tricks and limitations with the current code
+
+This is just a list of some experiences and tipps for running RESOLVE.
+
+- 
 
 ## Details of the Bayesian inference approach in RESOLVE
 
