@@ -179,7 +179,7 @@ A list of all parameters can be found [here](List of all parameters). Parameters
 
 This is just a list of some experiences and tipps for running RESOLVE.
 
-- 
+- the most essential parameter really is the starting guess for the extended and/or the point-like field. From this starting guess, the numerical optimization of the Posterior is derived, it has a major influence on convergence time and numerical stability. The standard choice of a constant starting guess depending on the total source flux works relatively robustly. Often, a full image as starting guess does not work as well, as one might assume, either because of image articfacts or because a more complex field actually constrains the numerical optimization too much. 
 
 ## Details of the Bayesian inference approach in RESOLVE
 
