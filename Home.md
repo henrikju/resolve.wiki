@@ -113,7 +113,18 @@ reconstruction. Conceptionally similar to classical major-minor cycles in CLEAN 
 
 Internal parameters for the RESOLVE code are set in parameter files, save in the folder "configuration". The parameter files are automatically loaded, depending on which of the [[RESOLVE modes]] are used. In principle, for the standard modes, most parameters can be used at default settings. Often this is not sufficient and, in addition, some of the parameters need be set by hand before each run in any case to ensure best performance. 
 
-A list of all parameters can be found [here](List of all parameters)
+A list of all parameters can be found [here](List of all parameters). Parameters can simply be changed in the parameter file, which belongs to the wanted RESOLVE mode. In the following, the most important parameter decisons **neded for basically all runs of RESOLVE** are listed:
+
+**noise_est**: string; SNR_assumed; * sets the way RESOLVE should handle the visibility noise. An accurate knowledge of the measurement noise per visibility data point is absolutely crucial for RESOLVE to produce high quality reconstructions. The measurement noise is a central part of the statistical model behind the inference procedures implemented in RESOLVE (this would be true for any Bayesian method or even any Maximum-Likelihood-Fit of the visibility data). Options are* 
+
+- *"SNR_assumed": Assumes an empirical signal-to-noise ratio, defined in the float parameter SNR_assumed, and calculates a constant noise level from that.* _**Standard choice.**_
+
+- *"simple": Estimates the measurement noise from the fluctuations in the visibilities. Very inaccurate.*
+
+- *"from_file": Loads a noise array from a file given directly in the code, resolve.py, line 1084. Rarely used, therefore not implemented well.*
+
+- *else: Uses the "sigma" column of the measurement set.*
+
 
 ## Tipps, tricks and limitations with the current code
 
