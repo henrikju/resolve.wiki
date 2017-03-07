@@ -44,7 +44,9 @@ possibly more robust in high noise cases, against outliers or wrongly measured n
 
 RESOLVE is a python package with much functionality actually being deferred to underlying C routines. For the end user it is simply started as a command line python tool using the main function resolve.py:
 
-python resolve.py *data_pathname imsize cellsize resolve mode*
+python resolve.py *data_pathname imsize cellsize resolve-mode*
+
+Only a few decisions need to be made befor each run. These include the choices for the listed arguments *imsize, cellsize, and resolve-mode*, but also a few parameter settings. The most important is what starting guess to use for the extended (and/or point-source-like) field. The standard choice is a constant field with a value of the logarithm of the extended flux divided by the number of pixels. See more [here](#important-parameters) or [here](List of important parameters). Alternatively, a fully reconstruction e.g. from CLEAN can bes used as a starting guess, but often might be to strict and actually mislead the numerics of the optimization routines.
 
 ### Options:
 
