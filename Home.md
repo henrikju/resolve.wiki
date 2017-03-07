@@ -181,6 +181,12 @@ This is just a list of some experiences and tipps for running RESOLVE.
 
 - the most essential parameter really is the starting guess for the extended and/or the point-like field. From this starting guess, the numerical optimization of the Posterior is derived, it has a major influence on convergence time and numerical stability. The standard choice of a constant starting guess depending on the total source flux works relatively robustly. Often, a full image as starting guess does not work as well, as one might assume, either because of image articfacts or because a more complex field actually constrains the numerical optimization too much. 
 
+- the starting guesses are also the main problem for the stability of the Point-RESOLVE algorithm, since here, *two* fields are optimized together and need two well chosen starting guesses. So far, in practice, CLEAN images with strong uvcuts work less well as one might hope. In any case, in the "prerun" part of the pointresolve-mode one should first optimize for the field that has a lower quality starting guess. 
+
+- the parameter "crudeHessian" activates a mode, where a rough approximation of the Posterior is used ([introduced in the fastResolve paper](#details-of-the-bayesian-inference-approach-in-resolve)). This mode is only tested together with the fastRESOLVE mode, but in theory, it can be used also with the full RESOLVE response.
+
+- the simulation section of the code needs a measurement set for a specific uv-coverage, it cannot simulate coverages on its own. 
+
 ## Details of the Bayesian inference approach in RESOLVE
 
 For the moment, please consult the following publications
