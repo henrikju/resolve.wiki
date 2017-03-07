@@ -87,9 +87,8 @@ Size of one pixel in rad. Choose as in standard CLEAN imaging.
 Activates one of the available [[RESOLVE modes]], employing different features of the package with sets of 
 (more or less) robust default parameters for the underlying inference and optimization routines. The idea is that for
 'standard cases' and high SNR, the end user only has to choose from these and doesn't need to bother with the complex
-numerical details. Every interested user can define custom modes and change virtually all parameters and combinations 
-of sub-routines. This way the more experimental features like PointResolve or MF-Resolve can also be explored.
-[test](Mode customization and experimental features)
+numerical details. Every interested user can define [custom modes](Mode customization and experimental features) and change virtually all [parameters](#important-parameters) and combinations of sub-routines. This way the more experimental features like PointResolve or MF-Resolve can also be explored.
+
 
 _**For almost all modes, the best strategy to run RESOLVE successful in a blind fashion, is to choose a **_
 
@@ -110,7 +109,7 @@ reconstruction. Conceptionally similar to classical major-minor cycles in CLEAN 
 
 - '*_simulation': run the chosen RESOLVE mode while simulating a data set. This mode needs a given uv-coverage to work.
 
-### Important Parameters:
+### Important parameters:
 
 ## Tipps, tricks and limitations with the current code
 
