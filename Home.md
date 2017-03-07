@@ -185,7 +185,9 @@ This is just a list of some experiences and tipps for running RESOLVE.
 
 - the parameter "crudeHessian" activates a mode, where a rough approximation of the Posterior is used ([introduced in the fastResolve paper](#details-of-the-bayesian-inference-approach-in-resolve)). This mode is only tested together with the fastRESOLVE mode, but in theory, it can be used also with the full RESOLVE response.
 
-- the simulation section of the code needs a measurement set for a specific uv-coverage, it cannot simulate coverages on its own. 
+- the simulation section of the code needs a measurement set for a specific uv-coverage, it cannot simulate coverages on its own.
+
+- an uncertainty map is *not* part of one of the standard modes, but *a mode itself*, because calculating it is the most computationally demanding part of the code. For the uncertainty map, the diagonal of a very huge matrix (imsize**2 * imsize**2) needs to be "probed" using randomly drawn vectors. For this, the two parameters "nrun" and "ncpu" are most important. The first defines the number of such probes, a rough rule of thumb should be to use at least 128, better many more. The second defines the number of cpus used for this procedure, since the code is multithreaded.
 
 ## Details of the Bayesian inference approach in RESOLVE
 
