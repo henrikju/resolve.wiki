@@ -113,7 +113,39 @@ reconstruction. Conceptionally similar to classical major-minor cycles in CLEAN 
 
 Internal parameters for the RESOLVE code are set in parameter files, save in the folder "configuration". The parameter files are automatically loaded, depending on which of the [[RESOLVE modes]] are used. In principle, for the standard modes, most parameters can be used at default settings. Often this is not sufficient and, in addition, some of the parameters need be set by hand before each run in any case to ensure best performance. 
 
-A list of all parameters can be found [here](List of all parameters). Parameters can simply be changed in the parameter file, which belongs to the wanted RESOLVE mode. In the following, the most important parameter decisons **neded for basically all runs of RESOLVE** are listed:
+A list of all parameters can be found [here](List of all parameters). Parameters can simply be changed in the parameter file, which belongs to the wanted RESOLVE mode. In the following, the most important parameter decisons are listed:
+
+**init_type_m**: string; const; *which extended starting guess to use for the first MAP optimization. Options are:*
+
+- *"const": a constant value. Works well if the constant value is chosen from a known total source flux.* _**This is the standard choice and should be done by the user before every run**_ *if an estimated of the expected total source flux is available. The exact value is set by the parameter m_start.*
+
+- *"dirty": uses the dirty image. From experience, not adviced in most cases. 
+
+- *else: assumes the string parameter to point to a file that is assumed to be a .npy-file holding an image as starting guess (e.g. a CLEAN image). *
+
+**init_type_u**: string; const; _**crucial parameter**_, *which compact starting guess to use for the first MAP optimization. Options are:*
+
+- *"const": a constant value. Works well if the constant value is chosen from a known total source flux.* _**This is the standard choice and should be done by the user before every run**_ *if an estimated of the expected total source flux is available. The exact value is set by the parameter u_start.*
+
+- *"dirty": uses the dirty image. From experience, not adviced in most cases. 
+
+- *else: assumes the string parameter to point to a file that is assumed to be a .npy-file holding an image as starting guess (e.g. a CLEAN image). *
+
+**m_start**: float; -6; *start value for a constant extended starting guess. Recommended is to chose the value roughly as the logarithm of the total flux divided by the number of pixels.*
+
+**u_start**: float; -2; *start value for a constant compact starting guess. Recommended is to chose the value roughly as the logarithm of the total flux divided by the number of pixels.*
+
+**init_type_p**: string; structure; _**crucial parameter**_, *which power spectrum starting guess to use for the first MAP optimization. Options are:*
+
+- *"const": a constant value. Simple but ok if chosen rather high and if the image starting guess is not bad.*
+
+- *"k^2": a generic falling power law with index 2.*
+
+- *"k^2_mon": a generic falling power law with index 2, with specially adjusted monopole roughly estimated from the starting guess.
+
+- *"structure": a generic falling power law with index 2, with specially adjusted scale roughly estimated from the starting guess.
+
+- *else: assumes the string parameter to point to a file that is assumed to be a .npy-file holding a specific power spectrum as starting guess (e.g. from a CLEAN image). *
 
 **noise_est**: string; SNR_assumed; * sets the way RESOLVE should handle the visibility noise. An accurate knowledge of the measurement noise per visibility data point is absolutely crucial for RESOLVE to produce high quality reconstructions. The measurement noise is a central part of the statistical model behind the inference procedures implemented in RESOLVE (this would be true for any Bayesian method or even any Maximum-Likelihood-Fit of the visibility data). Options are* 
 
@@ -125,6 +157,19 @@ A list of all parameters can be found [here](List of all parameters). Parameters
 
 - *else: Uses the "sigma" column of the measurement set.*
 
+**map_algo**: string; L-BFGS-B; _**crucial parameter**_, *sets which oprimization routine is used to find the MAP solution for the extended field.* _**Standard is L-BFGS-B**_ *. Options are either "sd" for a steepest descent or any of the routines implemented in scipy.optimize.minimize (https://docs.scipy.org/doc/scipy-0.18.1/reference/generated/scipy.optimize.minimize.html). Standard choice is a L-BFGS-B routine.*
+
+**map_algo_u**: string; L-BFGS-B; _**crucial parameter**_, *sets which oprimization routine is used to find the MAP solution for the compact field.* _**Standard is L-BFGS-B**_ *. Options are either "sd" for a steepest descent or any of the routines implemented in scipy.optimize.minimize (https://docs.scipy.org/doc/scipy-0.18.1/reference/generated/scipy.optimize.minimize.html).Standard choice is a L-BFGS-B routine.*
+
+**map_iter**: float; 100; *Numerical paramter, setting the maximum number of iterations used extended optimization method.*
+
+**map_iter_u**: float; 1e-4; *Numerical paramter, setting the maximum number of iterations used compact optimization method.*
+
+**pspec_iter**: float; 150; *Numerical paramter, setting the maximum number of iterations used for the power sepctrum optimization method.*
+
+**ncpu**: float; 2; *Number of cpus that can be used in multithreading of nifty processes.*
+
+**nrun**: float; 8; *Number of random vectors that are used in estimating inverse operator matrix representations in nifty processes. For high accuracies, especially for uncertainty estimations, this should be much higher than 8, at least 128.*
 
 ## Tipps, tricks and limitations with the current code
 
