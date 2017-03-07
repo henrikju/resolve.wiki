@@ -48,6 +48,8 @@ python resolve.py *data_pathname imsize cellsize resolve-mode*
 
 Only a few decisions need to be made before each run. These include the choices for the listed arguments *imsize, cellsize, and resolve-mode*, but also a few parameter settings. The most important is what starting guess to use for the extended (and/or point-source-like) field. The standard choice is a constant field with a value of the logarithm of the extended flux divided by the number of pixels. See more [here](#important-parameters) or [here](List of all parameters). Alternatively, a fully reconstruction, e.g. from CLEAN, can be used as a starting guess, but often might be too strict and actually mislead the numerics of the optimization routines.
 
+Be aware that the code in its present state is comparatively slow (with respect to standard radio imaging techniques). The computational costs depend on image size and data size. For an idea: a single channel reconstrcution using the standard_resolve mode (fastRESOLVE and RESOLVE combined) of a VLA data set with 2000^2 pixels may take a day or two, depending on wanted accuracy. Larger maps, long power spectrum reconstructions, huge data sets, multifrequency mode and accurate uncertainty maps can prolong this significantly.  
+
 ### Options:
 
 -s "save-string": custom save directory suffix. All results with be saved in the directory "resolve_output_save-string".
