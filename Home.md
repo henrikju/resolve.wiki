@@ -111,6 +111,10 @@ reconstruction. Conceptionally similar to classical major-minor cycles in CLEAN 
 
 ### Important parameters:
 
+Internal parameters for the RESOLVE code are set in parameter files, save in the folder "configuration". The parameter files are automatically loaded, depending on which of the [[RESOLVE modes]] are used. In principle, for the standard modes, most parameters can be used at default settings. Often this is not sufficient and, in addition, some of the parameters need be set by hand before each run in any case to ensure best performance. 
+
+A list of all parameters can be found [here](List of all parameters)
+
 ## Tipps, tricks and limitations with the current code
 
 This is just a list of some experiences and tipps for running RESOLVE.
